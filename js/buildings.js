@@ -40,7 +40,7 @@ const BUILDINGS = [
     short: "Libraries",
     name: "The Libraries: Price Gilbert, Crosland & CULC",
     teaser: "From Price Gilbert (1953) to Crosland Tower (1969) to the Clough Commons, tracing how the library grew with campus.",
-    who: "TBD",
+    who: "Avary",
     shapes: [[557, 518, 46, 46], [602, 546, 34, 34], [630, 573, 36, 25]]
   },
   {
