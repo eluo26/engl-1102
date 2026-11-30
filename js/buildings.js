@@ -49,7 +49,8 @@ const BUILDINGS = [
     name: "Student Center & Campus Recreation Center",
     teaser: "Two campus landmarks for student programming, dining, fitness, aquatics, and community.",
     who: "Everyone",
-    shapes: [[493, 490, 70, 50], [412, 650, 70, 60]]
+    label: [528, 535],
+    shapes: [[560, 520, 86, 58], [235, 445, 86, 58]]
   },
   {
     id: "howey",
