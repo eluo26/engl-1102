@@ -49,7 +49,7 @@ const BUILDINGS = [
     name: "John Lewis Student Center",
     teaser: "A campus hub for dining, student programming, meetings, entertainment, and events.",
     who: "Everyone",
-    shapes: [[420, 610, 125, 75]]
+    shapes: [[451, 590, 63, 38]]
   },
   {
     id: "crc",
@@ -57,7 +57,7 @@ const BUILDINGS = [
     name: "Campus Recreation Center",
     teaser: "Georgia Tech’s home for fitness, aquatics, sports, and intramural recreation.",
     who: "Everyone",
-    shapes: [[130, 445, 170, 75]]
+    shapes: [[173, 482, 85, 38]]
   },
   {
     id: "howey",
