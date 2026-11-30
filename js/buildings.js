@@ -44,12 +44,20 @@ const BUILDINGS = [
     shapes: [[557, 518, 46, 46], [602, 546, 34, 34], [630, 573, 36, 25]]
   },
   {
-    id: "student-center-crc",
-    short: "Student Center & CRC",
-    name: "Student Center & Campus Recreation Center",
-    teaser: "Two campus landmarks for student programming, dining, fitness, aquatics, and community.",
+    id: "student-center",
+    short: "Student Center",
+    name: "John Lewis Student Center",
+    teaser: "A campus hub for dining, student programming, meetings, entertainment, and events.",
     who: "Everyone",
-    shapes: [[488, 625, 82, 52], [170, 475, 110, 54]]
+    shapes: [[420, 610, 125, 75]]
+  },
+  {
+    id: "crc",
+    short: "CRC",
+    name: "Campus Recreation Center",
+    teaser: "Georgia Tech’s home for fitness, aquatics, sports, and intramural recreation.",
+    who: "Everyone",
+    shapes: [[130, 445, 170, 75]]
   },
   {
     id: "howey",
