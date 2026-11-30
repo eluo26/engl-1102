@@ -44,6 +44,14 @@ const BUILDINGS = [
     shapes: [[557, 518, 46, 46], [602, 546, 34, 34], [630, 573, 36, 25]]
   },
   {
+    id: "student-center-crc",
+    short: "Student Center & CRC",
+    name: "Student Center & Campus Recreation Center",
+    teaser: "Two campus landmarks for student programming, dining, fitness, aquatics, and community.",
+    who: "Everyone",
+    shapes: [[493, 490, 70, 50], [412, 650, 70, 60]]
+  },
+  {
     id: "howey",
     short: "Howey",
     name: "Howey Physics Building",
