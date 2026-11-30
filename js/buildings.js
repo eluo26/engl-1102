@@ -36,12 +36,28 @@ const BUILDINGS = [
     shapes: [[567, 600, 58, 35]]
   },
   {
-    id: "libraries",
-    short: "Libraries",
-    name: "The Libraries: Price Gilbert, Crosland & CULC",
-    teaser: "From Price Gilbert (1953) to Crosland Tower (1969) to the Clough Commons, tracing how the library grew with campus.",
+    id: "crosland",
+    short: "Crosland",
+    name: "Crosland Tower",
+    teaser: "The graduate library addition, dedicated in 1969 and renamed for librarian Dorothy Crosland.",
     who: "Avary",
-    shapes: [[557, 518, 46, 46], [602, 546, 34, 34], [630, 573, 36, 25]]
+    shapes: [[630, 573, 36, 25]]
+  },
+  {
+    id: "clough",
+    short: "Clough Commons",
+    name: "Clough Undergraduate Learning Commons",
+    teaser: "A central learning commons bringing classrooms, technology, study, and academic support together.",
+    who: "Avary",
+    shapes: [[557, 518, 46, 46]]
+  },
+  {
+    id: "price-gilbert",
+    short: "Price Gilbert",
+    name: "Price Gilbert Memorial Library",
+    teaser: "Georgia Tech’s 1953 library and its later transformation into a connected learning space.",
+    who: "Avary",
+    shapes: [[602, 546, 34, 34]]
   },
   {
     id: "student-center",

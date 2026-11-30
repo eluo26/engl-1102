@@ -11,7 +11,6 @@ or server needed.
 ```
 gt-campus-story/
 ├── index.html            Home page: title, intro paragraph, interactive map, building cards
-├── about.html            About page (audience, positionality, team)
 ├── css/style.css         All styling (colors, fonts, layout)
 ├── js/buildings.js       LIST OF BUILDINGS: names, teasers, authors, map positions
 ├── js/map.js             Makes the map clickable (no need to edit)
@@ -21,7 +20,8 @@ gt-campus-story/
 │   ├── stamps.html       (Charlie)
 │   ├── brittain.html     (Georgia)
 │   ├── dm-smith.html     (Katy)
-│   ├── libraries.html, skiles.html, tech-square.html  (TBD)
+│   ├── crosland.html, clough.html, price-gilbert.html  (Avary)
+│   ├── skiles.html, tech-square.html  (TBD)
 │   ├── east-campus-dorms.html  (Ethan)
 │   └── _template.html
 └── assets/
@@ -83,4 +83,4 @@ This is a static website, so it can be hosted directly from the repository:
 4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
 5. After GitHub finishes publishing, the site will be available at `https://USERNAME.github.io/REPOSITORY/`.
 
-To publish later edits, run `git add .`, `git commit -m "Describe your update"`, and `git push`. Before making the site public, review the remaining draft notes on the home and About pages, add supporting historical citations to the Stamps page, and confirm the original photo credit for the Howey hero image.
+To publish later edits, run `git add .`, `git commit -m "Describe your update"`, and `git push`. Before making the site public, review the remaining draft notes on the home page, add supporting historical citations to the Stamps page, and confirm the original photo credit for the Howey hero image.
