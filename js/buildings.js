@@ -32,7 +32,7 @@ const BUILDINGS = [
     short: "Skiles",
     name: "Skiles Classroom Building",
     teaser: "Home of the School of Mathematics and the School of Literature, Media, and Communication.",
-    who: "TBD",
+    who: "Georgia and Niyu",
     shapes: [[567, 600, 58, 35]]
   },
   {
