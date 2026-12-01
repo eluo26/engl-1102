@@ -59,8 +59,13 @@
 
     layer.appendChild(a);
 
-    // ---- index card ----
-    if (grid) {
+  });
+
+  // Keep the index alphabetical without changing the map's hotspot order.
+  if (grid) {
+    BUILDINGS.slice().sort(function (a, b) {
+      return a.name.localeCompare(b.name);
+    }).forEach(function (b) {
       const c = document.createElement("a");
       c.className = "card";
       c.href = pageFor(b);
@@ -72,8 +77,8 @@
       c.addEventListener("mouseenter", function () { setActive(b.id, true); });
       c.addEventListener("mouseleave", function () { setActive(b.id, false); });
       grid.appendChild(c);
-    }
-  });
+    });
+  }
 
   function setActive(id, on) {
     document.querySelectorAll('[data-id="' + id + '"]').forEach(function (el) {
