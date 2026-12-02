@@ -382,6 +382,7 @@ a { color: var(--navy); }
 
 .section { padding: 62px 0 10px; }
 .section .prose { max-width: 70ch; }
+.section .prose, .research-copy { font-family: var(--sans); }
 .section .prose p { margin: 0 0 1.1em; }
 .section-num { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--gold-wash); font-family: var(--sans); font-size: 11px; color: var(--navy); letter-spacing: .14em; }
 
