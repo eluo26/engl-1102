@@ -11,6 +11,7 @@ or server needed.
 ```
 gt-campus-story/
 ├── index.html            Home page: title, intro paragraph, interactive map, building cards
+├── works-cited.html      Centralized source list, grouped by building
 ├── css/style.css         All styling (colors, fonts, layout)
 ├── js/buildings.js       LIST OF BUILDINGS: names, teasers, authors, map positions
 ├── js/map.js             Makes the map clickable (no need to edit)

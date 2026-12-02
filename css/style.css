@@ -439,6 +439,10 @@ figcaption cite { font-style: italic; }
 /* Sources */
 .sources ol { max-width: 80ch; padding-left: 22px; font-size: 16px; }
 .sources li { margin-bottom: 10px; padding-left: 6px; text-indent: 0; }
+.sources .source-annotation { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.sources .source-annotation strong { color: var(--navy); font-family: var(--sans); }
+.works-cited .section { padding: 24px 0 0; }
+.works-cited .sources li { overflow-wrap: anywhere; }
 
 /* Prev / next */
 .pager { display: flex; justify-content: space-between; gap: 16px; padding: 40px 0 64px; font-family: var(--sans); }
@@ -473,7 +477,12 @@ a:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 3px; }
   .then-now { grid-template-columns: 1fr; }
   .then-now article + article { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
   .facts div { border-right: 0; border-bottom: 1px solid var(--line); }
-  .topbar nav a:not(:first-child) { display: none; }
+  .topbar .wrap { gap: 6px; padding-right: 12px; padding-left: 12px; }
+  .topbar .brand { font-size: 12px; white-space: nowrap; }
+  .topbar nav a { margin-left: 0; padding: 6px 3px; font-size: 10px; }
+  .topbar nav { display: flex; }
+  .topbar nav a { display: none; }
+  .topbar nav a:last-child { display: inline-block; }
   .bldg .tag { display: none; }
 }
 
